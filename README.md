@@ -1,5 +1,5 @@
 <p align="center">
-<img src="banner.svg" width="100%" alt="Hayatt Khan, undergrad CS student and researcher" />
+<img src="hk-banner.svg" width="100%" alt="Hayatt Khan, undergrad CS student and researcher" />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 <img src="https://img.shields.io/badge/14-dark_pattern_classifiers-EBD86E?style=for-the-badge&labelColor=2E5E57" alt="14 dark pattern classifiers" />
 </p>
 
-<p align="center"><img src="h-about.svg" alt="about" /></p>
+<p align="center"><img src="hk-about.svg" alt="about" /></p>
 
 | | |
 |---|---|
@@ -33,7 +33,7 @@
 - [ ] publish the greenwashing research from IIT Bombay
 - [ ] figure out the ending
 
-<p align="center"><img src="h-experience.svg" alt="experience" /></p>
+<p align="center"><img src="hk-experience.svg" alt="experience" /></p>
 
 <table>
 <tr>
@@ -46,7 +46,7 @@
 </tr>
 </table>
 
-<p align="center"><img src="h-projects.svg" alt="projects" /></p>
+<p align="center"><img src="hk-projects.svg" alt="projects" /></p>
 
 <table>
 <tr>
@@ -78,7 +78,7 @@
 </tr>
 </table>
 
-<p align="center"><img src="h-stack.svg" alt="stack" /></p>
+<p align="center"><img src="hk-stack.svg" alt="stack" /></p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,html,css&perline=7" alt="Python, C, C++, Java, JavaScript, HTML, CSS" />
@@ -107,4 +107,4 @@
 <a href="mailto:hayattk14@gmail.com"><img src="https://img.shields.io/badge/say_hi-2E5E57?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 </p>
 
-<p align="center"><img src="h-thanks.svg" alt="thanks for stopping by." /></p>
+<p align="center"><img src="hk-thanks.svg" alt="thanks for stopping by." /></p>
