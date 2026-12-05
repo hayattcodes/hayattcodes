@@ -14,6 +14,10 @@
 <img src="https://img.shields.io/badge/14-dark_pattern_classifiers-EBD86E?style=for-the-badge&labelColor=2E5E57" alt="14 dark pattern classifiers" />
 </p>
 
+<p align="center"><sub><b>currently obsessed with</b></sub></p>
+
+<p align="center"><img src="hk-ticker.svg" width="100%" alt="Currently researching: greenwashing, dark patterns, AI-generated websites, LLM code safety, consumer trust" /></p>
+
 <p align="center"><img src="hk-about.svg" alt="about" /></p>
 
 | | |
@@ -35,60 +39,40 @@
 
 <p align="center"><img src="hk-experience.svg" alt="experience" /></p>
 
-<table>
-<tr>
-<td width="32%" valign="top"><b>Undergraduate Research Collaborator</b><br /><sub>IIT Bombay · Mumbai<br />Dec 2026</sub></td>
-<td valign="top">Researching greenwashing and misleading sustainability claims. I build and analyse a dataset of environmental claims, study how credible and transparent they are and how much consumers trust them, and I'm co-writing an academic publication.</td>
-</tr>
-<tr>
-<td width="32%" valign="top"><b>Summer Project Intern</b><br /><sub>Cornell Tech · Remote<br />Jul 2026</sub></td>
-<td valign="top">Built a transformer-based classifier that tells AI-generated ("vibe-coded") websites from human-built ones. Collected 7,500+ human-made sites, wrote a Playwright scraper for sites from Lovable, Bolt, v0, Base44 and Replit, and ran the whole pipeline from scraping to evaluation.</td>
-</tr>
-</table>
+<p align="center">
+<img src="hk-card-iit.svg" width="49%" alt="Undergraduate Research Collaborator at IIT Bombay, Dec 2026: researching greenwashing and misleading sustainability claims" />
+<img src="hk-card-cornell.svg" width="49%" alt="Summer Project Intern at Cornell Tech, Jul 2026: transformer classifier for AI-generated websites" />
+</p>
 
 <p align="center"><img src="hk-projects.svg" alt="projects" /></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🔍 <a href="https://github.com/hayattcodes/lumen_dark_pattern_detector">Lumen</a></h3>
-<sub><b>open-source chrome extension · jun 2026</b></sub>
-<p>Spots dark patterns in real time on Indian shopping sites like Amazon.in, Flipkart and Myntra. It uses 14 classifiers mapped to India's DPDP Act 2023 and CCPA, and was reviewed by Prof. Vamsi Kanuri and Prof. Colin M. Gray.</p>
-<p><code>JavaScript</code> <code>Manifest V3</code> <code>NLP</code> <code>DOM</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>🫥 <a href="https://github.com/hayattcodes/Slop-Detector">Slop Detector</a></h3>
-<sub><b>cornell tech · sept 2026</b></sub>
-<p>Flags design patterns typical of AI-generated interfaces by reading the page's DOM and computed CSS: layout, repetition, colour palettes, typography and spacing. Guided by Prof. Wendy Ju and H. Sandhaus.</p>
-<p><code>JavaScript</code> <code>DOM API</code> <code>CSSOM</code> <code>Chrome Extension API</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🛡️ <a href="https://github.com/hayattcodes/BlueCore-Cognition">CodeGuard (BlueCore Cognition)</a></h3>
-<sub><b>safety layer for LLM-generated code · oct 2026</b></sub>
-<p>Stops unsafe AI-written code before it runs, using AST parsing, 40+ detection rules and fail-closed execution. 97.87% F1 with a 0% false-positive rate, and 0.137 ms median latency.</p>
-<p><code>Python</code> <code>FastAPI</code> <code>AST</code> <code>SQLGlot</code> <code>Pytest</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>📂 <a href="https://github.com/hayattcodes?tab=repositories">More work</a></h3>
-<sub><b>everything else</b></sub>
-<p>More projects and experiments live in my repositories.</p>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/hayattcodes/lumen_dark_pattern_detector"><img src="hk-card-lumen.svg" width="49%" alt="Lumen, an open-source Chrome extension that detects dark patterns on Indian shopping sites" /></a>
+<a href="https://github.com/hayattcodes/Slop-Detector"><img src="hk-card-slop.svg" width="49%" alt="Slop Detector, a tool that flags design patterns typical of AI-generated interfaces" /></a>
+<a href="https://github.com/hayattcodes/BlueCore-Cognition"><img src="hk-card-codeguard.svg" width="49%" alt="CodeGuard, a pre-execution safety layer for LLM-generated code" /></a>
+<a href="https://github.com/hayattcodes?tab=repositories"><img src="hk-card-more.svg" width="49%" alt="More work: browse all repositories" /></a>
+</p>
 
 <p align="center"><img src="hk-stack.svg" alt="stack" /></p>
 
 <p align="center">
+<img src="hk-tag-languages.svg" alt="languages" /><br />
 <img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,html,css&perline=7" alt="Python, C, C++, Java, JavaScript, HTML, CSS" />
-<br />
-<img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,postgres,mongodb,supabase&perline=7" alt="Django, FastAPI, React, Node.js, PostgreSQL, MongoDB, Supabase" />
-<br />
-<img src="https://skillicons.dev/icons?i=docker,git,github,gcp&perline=4" alt="Docker, Git, GitHub, Google Cloud" />
 </p>
 
 <p align="center">
+<img src="hk-tag-build.svg" alt="build" /><br />
+<img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs&perline=4" alt="Django, FastAPI, React, Node.js" />
+</p>
+
+<p align="center">
+<img src="hk-tag-data.svg" alt="data and cloud" /><br />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,gcp,docker&perline=5" alt="PostgreSQL, MongoDB, Supabase, Google Cloud, Docker" />
+</p>
+
+<p align="center">
+<img src="hk-tag-tools.svg" alt="tools and AI" /><br />
+<img src="https://skillicons.dev/icons?i=git,github&perline=2" alt="Git, GitHub" /><br />
 <img src="https://img.shields.io/badge/Claude-2E5E57?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 <img src="https://img.shields.io/badge/Gemini-2E5E57?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
 <img src="https://img.shields.io/badge/Copilot-2E5E57?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Copilot" />
